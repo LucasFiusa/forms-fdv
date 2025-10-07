@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formulário</title>
+  </head>
+  <body>
+    <!-- Campo de texto para digitar o nome do usuário -->
+    <!-- label: identifica o campo para o usuário,rotulo do input  -->
+    <!-- for="nome": conecta o label com o input de id="nome" -->
+    <h2>Nome</h2>
+    <label for="nome"> Nome: </label>
+
+    <!--    id="nome"  ID usado para vincular com o label -->
+    <!--   name="nome"  Nome do campo que será enviado ao servidor -->
+    <!--  placeholder="Seu nome aqui" Texto de ajuda exibido dentro do campo -->
+
+    <input type="text" placeholder="Seu nome aqui" id="nome" />
+
+    <h2>Email</h2>
+    <!-- Campo de email com validação automática -->
+    <label for="email"> Email:</label>
+    <input type="email" id="email" placeholder="seuemail@aqui" required />
+
+    <h2>Telefone</h2>
+    <!-- Campo para digitar o número de telefone -->
+    <label for="tel">Telefone:</label>
+    <input type="number" id="tel" placeholder="xx xxxxxxxx" />
+
+    <h2>Data Nascimento</h2>
+    <!-- Campo de data de nascimento -->
+    <!-- Mostra calendário para escolher a data -->
+    <label for="data"> Data de Nascimento:</label>
+    <input type="date" id="data" />
+
+    <h2>Senha</h2>
+    <!-- Campo de senha com ocultação dos caracteres -->
+    <label for="senha"> Senha:</label>
+    <input type="password" id="senha" placeholder="Sua senha pessoal aqui" />
+
+    <h2>Data de admissão</h2>
+    <!-- Mostra calendário para escolher a data -->
+    <label for="adm"> Data de admissão:</label>
+    <input type="date" id="adm" />
+
+    <h2>Outros de dados de formulário</h2>
+    <!-- Área de texto maior, para o usuário escrever uma mensagem -->
+    <label for="msn">Mensagem:</label>
+    <!--  name="mensagem"      Nome que será enviado -->
+    <!--  rows="4"   Quantidade de linhas visíveis -->
+    <!--  cols="40"  Largura aproximada da área -->
+    <textarea name="mensagem" id="msn" rows="5" cols="40"></textarea>
+
+    <h2>Cidade</h2>
+
+    <!-- Campo de seleção com opções de cidade -->
+    <select name="cidade" id="cidade">
+      <!-- Primeira opção apenas informativa -->
+
+      <option value="">Selecione</option>
+      <!-- Cada opção tem um valor que será enviado ao formulário -->
+      <option value="sp">São Paulo</option>
+      <option value="rj">Rio de Janeiro</option>
+      <option value="ro">Rondônia</option>
+      <option value="ce">Ceará</option>
+    </select>
+
+    <h2>Checkbox</h2>
+    <!-- Caixa de seleção para aceitar termos -->
+    <!-- O checkbox permite que o usuário marque uma opção -->
+    <input type="checkbox" name="" id="checkbox" />
+    <label for="checkbox">Checkbox</label>
+
+    <h2>Radio</h2>
+    <!-- Campo para envio de arquivo -->
+    <!-- Permite que o usuário envie imagens, PDFs, etc. -->
+    <input type="radio" id="radio" />
+    <label for="radio">Radio</label>
+
+    <h2>Botões</h2>
+
+    <!-- Botões de ação -->
+    <button type="submit">Enviar</button>
+    <!-- Envia os dados do formulário -->
+    <button type="reset">Reset</button>
+    <!-- Limpa todos os campos do formulário -->
+  </body>
+</html>
